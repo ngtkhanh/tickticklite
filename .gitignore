@@ -1,0 +1,18 @@
+# Dependencies & Build outputs
+node_modules/
+dist/
+dist-electron/
+coverage/
+
+# Environment & secrets
+.env*
+!.env.example
+
+# Logs & local OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Assistant configuration
+.agent/
+.agents/

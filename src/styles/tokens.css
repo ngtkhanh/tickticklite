@@ -1,0 +1,109 @@
+:root {
+  /* Brand & Accent (Teal Focus + Warm Action Orange from ui-ux-pro-max) */
+  --color-primary: #0d9488;
+  --color-primary-btn: #0f766e;
+  --color-primary-hover: #0d9488;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: rgba(13, 148, 136, 0.12);
+
+  --color-accent: #ea580c;
+  --color-accent-soft: rgba(234, 88, 12, 0.12);
+
+  /* Priority Colors */
+  --color-priority-high: #e11d48;
+  --color-priority-medium: #d97706;
+  --color-priority-low: #0d9488;
+  --color-priority-none: #94a3b8;
+
+  /* Semantic Status */
+  --color-success: #0d9488;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-danger-soft: rgba(220, 38, 38, 0.1);
+
+  /* Light Surface Palette (WCAG >= 4.5:1) */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-sidebar-bg: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Text Hierarchy */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #475569;
+
+  /* Subtle Shadows (Flat-first) */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 14px 32px rgba(15, 23, 42, 0.14);
+
+  /* Spacing Scale (4px / 8px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
+
+  /* Layout Dimensions */
+  --sidebar-width: 248px;
+  --detail-width: 348px;
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 2px var(--color-primary);
+}
+
+[data-theme='dark'] {
+  --color-primary: #14b8a6;
+  --color-primary-btn: #0d9488;
+  --color-primary-hover: #14b8a6;
+  --color-on-primary: #042f2e;
+  --color-primary-soft: rgba(20, 184, 166, 0.15);
+
+  --color-accent: #fb923c;
+  --color-accent-soft: rgba(251, 146, 60, 0.15);
+
+  --color-priority-high: #fb7185;
+  --color-priority-medium: #fbbf24;
+  --color-priority-low: #2dd4bf;
+  --color-priority-none: #64748b;
+
+  --color-bg: #0b1120;
+  --color-surface: #111c2e;
+  --color-surface-elevated: #17253b;
+  --color-surface-muted: #1e293b;
+  --color-sidebar-bg: #0f172a;
+  --color-border: #233248;
+  --color-border-strong: #334155;
+
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
